@@ -1,7 +1,7 @@
 {
   "id" : "cx.modal.Reflection",
   "runtime" : "org.gnome.Platform",
-  "runtime-version" : "49",
+  "runtime-version" : "51",
   "sdk" : "org.gnome.Sdk",
   "sdk-extensions" : [
     "org.freedesktop.Sdk.Extension.rust-stable"
@@ -13,8 +13,7 @@
     "--socket=fallback-x11",
     "--device=dri",
     "--socket=wayland",
-    "--env=RUST_BACKTRACE=1",
-    "--env=RUST_LOG=reflection=INFO,reflection_doc=INFO,reflection_node=INFO,p2panda=INFO,p2panda_net=WARN,p2panda_discovery=WARN,p2panda_sync=WARN"
+    "--env=RUST_LOG=WARN"
   ],
   "build-options" : {
     "append-path" : "/usr/lib/sdk/rust-stable/bin"
@@ -38,8 +37,8 @@
         {
           "type" : "git",
           "url" : "https://gitlab.gnome.org/GNOME/libspelling.git",
-          "tag" : "0.4.9",
-          "commit" : "e41e11d6ca6f5af987a46caa08036d5f0f629892"
+          "tag" : "0.4.11",
+          "commit" : "9e5d5ce2d3519551ac8a5430332e823e71bbc4ce"
         }
       ]
     },
@@ -53,8 +52,8 @@
         {
           "type" : "git",
           "url" : "https://github.com/p2panda/reflection.git",
-          "commit" : "2c841321dc80369f197cea04d78a8f86b75e84e9",
-          "tag" : "0.5"
+          "commit" : "e1ed1f594d37287e742d65dc37890b568e314a84",
+          "tag" : "0.6"
         },
         "reflection-cargo-sources.json",
         {
